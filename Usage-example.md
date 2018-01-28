@@ -33,4 +33,4 @@ And that gives us:
 
 ![Filled bracket for 8 participants](https://image.prntscr.com/image/qzV6ch6sRJGeWKVjPJuvLw.png)
 
-Please remember that the bracket visuals are completly customizable. This is just example.
+Please remember that the bracket visuals are completly customizable. This is just an example.
